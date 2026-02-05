@@ -37,7 +37,7 @@ Ideal como base para **assistentes financeiros**, **consultorias automatizadas**
 ### **1. Chat Trigger**
 Inicia a conversa e exibe a mensagem de boas-vindas da assistente:
 
-> “Olá, aqui é a Tairine. Sou sua assistente financeira especialista, preparada para apoiar você com análises de criptomoedas, Forex e macroeconomia. Como posso te ajudar hoje?”
+> “Olá, sou sua assistente financeira especialista, preparada para apoiar você com análises de criptomoedas, Forex e macroeconomia. Como posso te ajudar hoje?”
 
 ### **2. Agente de IA (LangChain Agent)**
 Configuração avançada com instruções para:
